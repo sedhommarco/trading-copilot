@@ -2,18 +2,10 @@
   "symbol": "LLY",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 1394.32,
-  "prev_close": 1443.5,
-  "fetched_at": "2026-12-01T11:01:58.438Z",
+  "current_price": 1406.28,
+  "prev_close": 1415.55,
+  "fetched_at": "2026-12-02T17:41:19.651Z",
   "history": [
-    {
-      "date": "2026-11-19",
-      "close": 1351.12
-    },
-    {
-      "date": "2026-11-20",
-      "close": 1347.11
-    },
     {
       "date": "2026-11-23",
       "close": 1364.6
@@ -33,6 +25,14 @@
     {
       "date": "2026-11-30",
       "close": 1394.3199
+    },
+    {
+      "date": "2026-12-01",
+      "close": 1376.9399
+    },
+    {
+      "date": "2026-12-02",
+      "close": 1406.28
     }
   ]
 }
