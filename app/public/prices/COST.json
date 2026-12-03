@@ -2,14 +2,10 @@
   "symbol": "COST",
   "currency": "USD",
   "exchange": "NMS",
-  "current_price": 1089.64,
-  "prev_close": 1110.08,
-  "fetched_at": "2026-12-02T17:41:19.646Z",
+  "current_price": 1095.26,
+  "prev_close": 1096.62,
+  "fetched_at": "2026-12-03T21:39:58.196Z",
   "history": [
-    {
-      "date": "2026-11-23",
-      "close": 1097.91
-    },
     {
       "date": "2026-11-24",
       "close": 1091.71
@@ -32,7 +28,11 @@
     },
     {
       "date": "2026-12-02",
-      "close": 1089.64
+      "close": 1090.29
+    },
+    {
+      "date": "2026-12-03",
+      "close": 1095.26
     }
   ]
 }

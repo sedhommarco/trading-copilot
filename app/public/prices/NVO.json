@@ -2,14 +2,10 @@
   "symbol": "NVO",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 40.985,
-  "prev_close": 40.7,
-  "fetched_at": "2026-12-02T17:41:20.324Z",
+  "current_price": 41.58,
+  "prev_close": 39.43,
+  "fetched_at": "2026-12-03T21:39:58.944Z",
   "history": [
-    {
-      "date": "2026-11-23",
-      "close": 39.14
-    },
     {
       "date": "2026-11-24",
       "close": 40.31
@@ -32,7 +28,11 @@
     },
     {
       "date": "2026-12-02",
-      "close": 40.985
+      "close": 41.21
+    },
+    {
+      "date": "2026-12-03",
+      "close": 41.58
     }
   ]
 }
