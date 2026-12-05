@@ -2,14 +2,10 @@
   "symbol": "ALK",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 37.87,
-  "prev_close": 36.66,
-  "fetched_at": "2026-12-04T11:08:57.791Z",
+  "current_price": 36.83,
+  "prev_close": 35.84,
+  "fetched_at": "2026-12-05T03:43:19.802Z",
   "history": [
-    {
-      "date": "2026-11-24",
-      "close": 36.65
-    },
     {
       "date": "2026-11-25",
       "close": 36.16
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-03",
       "close": 37.87
+    },
+    {
+      "date": "2026-12-04",
+      "close": 36.83
     }
   ]
 }

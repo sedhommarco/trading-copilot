@@ -2,14 +2,10 @@
   "symbol": "SPY",
   "currency": "USD",
   "exchange": "PCX",
-  "current_price": 739.18,
-  "prev_close": 730.2,
-  "fetched_at": "2026-12-04T11:08:57.019Z",
+  "current_price": 728.08,
+  "prev_close": 715.87,
+  "fetched_at": "2026-12-05T03:43:19.110Z",
   "history": [
-    {
-      "date": "2026-11-24",
-      "close": 718.78
-    },
     {
       "date": "2026-11-25",
       "close": 716.7
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-03",
       "close": 739.18
+    },
+    {
+      "date": "2026-12-04",
+      "close": 728.08
     }
   ]
 }
