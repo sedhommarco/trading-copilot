@@ -2,9 +2,9 @@
   "symbol": "BTC-USD",
   "currency": "USD",
   "exchange": "CCC",
-  "current_price": 47626.91,
-  "prev_close": 59959.484,
-  "fetched_at": "2026-12-08T07:48:00.852Z",
+  "current_price": 47671.44,
+  "prev_close": 59535.66,
+  "fetched_at": "2026-12-09T06:55:17.555Z",
   "history": [
     {
       "date": "2026-12-02",
@@ -31,8 +31,8 @@
       "close": 47403.4336
     },
     {
-      "date": "2026-12-08",
-      "close": 47626.9102
+      "date": "2026-12-09",
+      "close": 47671.4414
     }
   ]
 }
