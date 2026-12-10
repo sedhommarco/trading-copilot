@@ -2,18 +2,10 @@
   "symbol": "ETH-USD",
   "currency": "USD",
   "exchange": "CCC",
-  "current_price": 1419.2,
-  "prev_close": 1663.0746,
-  "fetched_at": "2026-12-09T06:55:17.556Z",
+  "current_price": 1464.72,
+  "prev_close": 1661.6531,
+  "fetched_at": "2026-12-10T10:35:41.746Z",
   "history": [
-    {
-      "date": "2026-12-02",
-      "close": 1645.0164
-    },
-    {
-      "date": "2026-12-03",
-      "close": 1610.955
-    },
     {
       "date": "2026-12-04",
       "close": 1412.3503
@@ -31,8 +23,16 @@
       "close": 1442.1001
     },
     {
+      "date": "2026-12-08",
+      "close": 1428.8314
+    },
+    {
       "date": "2026-12-09",
-      "close": 1419.2
+      "close": 1509.6072
+    },
+    {
+      "date": "2026-12-10",
+      "close": 1464.72
     }
   ]
 }
