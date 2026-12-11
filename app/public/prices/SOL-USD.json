@@ -2,14 +2,10 @@
   "symbol": "SOL-USD",
   "currency": "USD",
   "exchange": "CCC",
-  "current_price": 59.72,
-  "prev_close": 72.412,
-  "fetched_at": "2026-12-10T10:35:41.748Z",
+  "current_price": 57.33,
+  "prev_close": 70.4426,
+  "fetched_at": "2026-12-11T11:39:28.958Z",
   "history": [
-    {
-      "date": "2026-12-04",
-      "close": 57.5825
-    },
     {
       "date": "2026-12-05",
       "close": 56.5435
@@ -32,7 +28,11 @@
     },
     {
       "date": "2026-12-10",
-      "close": 59.72
+      "close": 57.8792
+    },
+    {
+      "date": "2026-12-11",
+      "close": 57.33
     }
   ]
 }

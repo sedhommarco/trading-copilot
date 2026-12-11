@@ -2,14 +2,10 @@
   "symbol": "JNJ",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 266.58,
-  "prev_close": 276.46,
-  "fetched_at": "2026-12-10T10:35:41.109Z",
+  "current_price": 257.19,
+  "prev_close": 273.94,
+  "fetched_at": "2026-12-11T11:39:28.318Z",
   "history": [
-    {
-      "date": "2026-12-01",
-      "close": 265.81
-    },
     {
       "date": "2026-12-02",
       "close": 267.53
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-09",
       "close": 266.58
+    },
+    {
+      "date": "2026-12-10",
+      "close": 257.19
     }
   ]
 }
