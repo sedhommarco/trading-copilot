@@ -2,14 +2,10 @@
   "symbol": "ACN",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 240.05,
-  "prev_close": 240.49,
-  "fetched_at": "2026-12-11T11:39:28.271Z",
+  "current_price": 238.93,
+  "prev_close": 241.84,
+  "fetched_at": "2026-12-12T11:54:44.755Z",
   "history": [
-    {
-      "date": "2026-12-02",
-      "close": 235.43
-    },
     {
       "date": "2026-12-03",
       "close": 249.7
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-10",
       "close": 240.05
+    },
+    {
+      "date": "2026-12-11",
+      "close": 238.93
     }
   ]
 }
