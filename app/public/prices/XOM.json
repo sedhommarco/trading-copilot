@@ -2,18 +2,10 @@
   "symbol": "XOM",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 152.54,
-  "prev_close": 160.18,
-  "fetched_at": "2026-12-12T11:54:43.383Z",
+  "current_price": 148.73,
+  "prev_close": 162.11,
+  "fetched_at": "2026-12-15T16:07:37.433Z",
   "history": [
-    {
-      "date": "2026-12-03",
-      "close": 161.37
-    },
-    {
-      "date": "2026-12-04",
-      "close": 162.3
-    },
     {
       "date": "2026-12-07",
       "close": 162.15
@@ -33,6 +25,14 @@
     {
       "date": "2026-12-11",
       "close": 152.54
+    },
+    {
+      "date": "2026-12-14",
+      "close": 151.23
+    },
+    {
+      "date": "2026-12-15",
+      "close": 148.73
     }
   ]
 }

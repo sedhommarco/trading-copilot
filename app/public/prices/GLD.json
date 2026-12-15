@@ -2,18 +2,10 @@
   "symbol": "GLD",
   "currency": "USD",
   "exchange": "PCX",
-  "current_price": 340.79,
-  "prev_close": 334.4,
-  "fetched_at": "2026-12-12T11:54:44.023Z",
+  "current_price": 338.54,
+  "prev_close": 330.62,
+  "fetched_at": "2026-12-15T16:07:38.130Z",
   "history": [
-    {
-      "date": "2026-12-03",
-      "close": 342.82
-    },
-    {
-      "date": "2026-12-04",
-      "close": 346.91
-    },
     {
       "date": "2026-12-07",
       "close": 346.38
@@ -33,6 +25,14 @@
     {
       "date": "2026-12-11",
       "close": 340.79
+    },
+    {
+      "date": "2026-12-14",
+      "close": 335.36
+    },
+    {
+      "date": "2026-12-15",
+      "close": 338.54
     }
   ]
 }

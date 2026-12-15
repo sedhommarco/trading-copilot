@@ -2,18 +2,10 @@
   "symbol": "CVX",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 198.47,
-  "prev_close": 212.45,
-  "fetched_at": "2026-12-12T11:54:43.372Z",
+  "current_price": 194.04,
+  "prev_close": 213.61,
+  "fetched_at": "2026-12-15T16:07:37.445Z",
   "history": [
-    {
-      "date": "2026-12-03",
-      "close": 212.33
-    },
-    {
-      "date": "2026-12-04",
-      "close": 212.31
-    },
     {
       "date": "2026-12-07",
       "close": 212.02
@@ -33,6 +25,14 @@
     {
       "date": "2026-12-11",
       "close": 198.47
+    },
+    {
+      "date": "2026-12-14",
+      "close": 196.88
+    },
+    {
+      "date": "2026-12-15",
+      "close": 194.04
     }
   ]
 }
