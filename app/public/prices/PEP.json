@@ -2,18 +2,10 @@
   "symbol": "PEP",
   "currency": "USD",
   "exchange": "NMS",
-  "current_price": 137.36,
-  "prev_close": 141.28,
-  "fetched_at": "2026-12-16T09:55:13.079Z",
+  "current_price": 136.1,
+  "prev_close": 141.37,
+  "fetched_at": "2026-12-17T02:39:06.967Z",
   "history": [
-    {
-      "date": "2026-12-04",
-      "close": 138.17
-    },
-    {
-      "date": "2026-12-07",
-      "close": 137.65
-    },
     {
       "date": "2026-12-08",
       "close": 137.1
@@ -33,6 +25,14 @@
     {
       "date": "2026-12-14",
       "close": 138.81
+    },
+    {
+      "date": "2026-12-15",
+      "close": 137.36
+    },
+    {
+      "date": "2026-12-16",
+      "close": 136.1
     }
   ]
 }
