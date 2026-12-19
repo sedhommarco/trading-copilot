@@ -2,14 +2,10 @@
   "symbol": "WMT",
   "currency": "USD",
   "exchange": "NMS",
-  "current_price": 120.12,
-  "prev_close": 126.04,
-  "fetched_at": "2026-12-18T01:37:05.169Z",
+  "current_price": 121.78,
+  "prev_close": 126.76,
+  "fetched_at": "2026-12-19T01:28:48.244Z",
   "history": [
-    {
-      "date": "2026-12-08",
-      "close": 126.31
-    },
     {
       "date": "2026-12-09",
       "close": 126.22
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-16",
       "close": 119.43
+    },
+    {
+      "date": "2026-12-17",
+      "close": 120.12
     }
   ]
 }
