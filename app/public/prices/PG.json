@@ -2,18 +2,10 @@
   "symbol": "PG",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 173.94,
-  "prev_close": 177.08,
-  "fetched_at": "2026-12-23T02:41:33.104Z",
+  "current_price": 175.13,
+  "prev_close": 176.53,
+  "fetched_at": "2026-12-24T02:50:40.948Z",
   "history": [
-    {
-      "date": "2026-12-11",
-      "close": 173.06
-    },
-    {
-      "date": "2026-12-14",
-      "close": 172.72
-    },
     {
       "date": "2026-12-15",
       "close": 171.84
@@ -33,6 +25,14 @@
     {
       "date": "2026-12-21",
       "close": 173.06
+    },
+    {
+      "date": "2026-12-22",
+      "close": 173.94
+    },
+    {
+      "date": "2026-12-23",
+      "close": 175.13
     }
   ]
 }
