@@ -2,14 +2,10 @@
   "symbol": "DLTR",
   "currency": "USD",
   "exchange": "NMS",
-  "current_price": 148.06,
-  "prev_close": 145.84,
-  "fetched_at": "2026-12-24T02:50:40.186Z",
+  "current_price": 147.31,
+  "prev_close": 144.59,
+  "fetched_at": "2026-12-25T02:41:22.218Z",
   "history": [
-    {
-      "date": "2026-12-15",
-      "close": 142.38
-    },
     {
       "date": "2026-12-16",
       "close": 146.71
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-23",
       "close": 148.06
+    },
+    {
+      "date": "2026-12-24",
+      "close": 147.31
     }
   ]
 }

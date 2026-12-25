@@ -2,14 +2,10 @@
   "symbol": "KO",
   "currency": "USD",
   "exchange": "NYQ",
-  "current_price": 93.59,
-  "prev_close": 96.08,
-  "fetched_at": "2026-12-24T02:50:40.955Z",
+  "current_price": 94.07,
+  "prev_close": 95.18,
+  "fetched_at": "2026-12-25T02:41:22.930Z",
   "history": [
-    {
-      "date": "2026-12-15",
-      "close": 93.33
-    },
     {
       "date": "2026-12-16",
       "close": 93.14
@@ -33,6 +29,10 @@
     {
       "date": "2026-12-23",
       "close": 93.59
+    },
+    {
+      "date": "2026-12-24",
+      "close": 94.07
     }
   ]
 }
